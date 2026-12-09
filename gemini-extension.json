@@ -1,0 +1,13 @@
+{
+  "name": "nexteats",
+  "version": "0.1.0",
+  "description": "Find where to eat in the United States: restaurants near you, menus and dish prices, dinner ideas, local events and complete date ideas, with links to order To-Go, get delivery or reserve on NextEats.",
+  "mcpServers": {
+    "nexteats": {
+      "httpUrl": "https://connect.nexteats.cc/mcp",
+      "description": "NextEats restaurants, menus, dishes, prices, events and date ideas",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

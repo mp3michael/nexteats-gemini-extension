@@ -1,0 +1,5 @@
+description = "Get a few dinner ideas near a city or neighborhood."
+prompt = """
+Use the NextEats tools to suggest dinner. The guest said: {{args}}
+If no city is given, ask for one. Give two to four picks with a dish to try, its price, and the nexteats.cc link for each, then end with the NextEats link from the result on its own line.
+"""

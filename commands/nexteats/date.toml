@@ -1,0 +1,5 @@
+description = "Plan a night out: a meal plus an event or experience within a budget."
+prompt = """
+Use NextEats date ideas to plan an outing for this request: {{args}}
+If no city is given, ask for one. Show each idea with its line items and total, keep "est." on meal estimates, and end with the NextEats link from the result on its own line.
+"""

@@ -1,0 +1,5 @@
+description = "Find a specific dish nearby, with prices."
+prompt = """
+Use NextEats to find this dish and its prices at nearby restaurants: {{args}}
+If no city is given, ask for one. Show the best matches with prices, the nexteats.cc link for each restaurant, and end with the NextEats link from the result on its own line.
+"""
